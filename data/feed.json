@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:01:51Z",
+ "updated": "2026-12-17T05:48:10Z",
  "channels": [
   {
    "handle": "@RobTopGames",
@@ -7,19 +7,9 @@
    "name": "RobTopGames"
   },
   {
-   "handle": "@GDColon",
-   "id": "UCFDsxSlQXpLLpVScy2NmbcQ",
-   "name": "GD Colon"
-  },
-  {
    "handle": "@Wulzy",
    "id": "UCoJzXOukwqP96D0Uczqf74Q",
    "name": "Wulzy"
-  },
-  {
-   "handle": "@Viprin",
-   "id": "UCUwapObI2gw2Tovu5oj-wng",
-   "name": "Viprin"
   },
   {
    "handle": "@npesta",
@@ -43,35 +33,8 @@
    "title": "My Viewers Made A Game About Me...",
    "channel": "npesta",
    "published": "2026-12-13T20:40:30+00:00",
-   "views": 57339,
+   "views": 59053,
    "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "f65I6E1bw8o",
-   "title": "Geometry Dash Update 3.0 Sneak Peek",
-   "channel": "GD Colon",
-   "published": "2026-12-05T08:11:13+00:00",
-   "views": 149134,
-   "short": true,
-   "category": "latest"
-  },
-  {
-   "id": "fwM-NDSVaAA",
-   "title": "Leaking the Next Geometry Dash Update",
-   "channel": "GD Colon",
-   "published": "2026-11-22T17:00:08+00:00",
-   "views": 620451,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "hij9LHPJbQQ",
-   "title": "day 2 of GRIEF as my first extreme demon in geometry dash",
-   "channel": "GD Colon",
-   "published": "2026-10-29T16:00:28+00:00",
-   "views": 108548,
-   "short": true,
    "category": "latest"
   },
   {
@@ -79,35 +42,8 @@
    "title": "My Longest Geometry Dash Grind EVER",
    "channel": "npesta",
    "published": "2026-10-28T18:59:59+00:00",
-   "views": 422893,
+   "views": 423202,
    "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "E2k4Sm6zeT4",
-   "title": "beating GRIEF as my first extreme demon in geometry dash",
-   "channel": "GD Colon",
-   "published": "2026-10-28T16:07:03+00:00",
-   "views": 80425,
-   "short": true,
-   "category": "latest"
-  },
-  {
-   "id": "FBnuxmGT0W4",
-   "title": "Beating GRIEF as my first Extreme Demon",
-   "channel": "GD Colon",
-   "published": "2026-10-06T16:00:07+00:00",
-   "views": 504613,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "QBMhrh2J-Fg",
-   "title": "please organize your geometry dash levels",
-   "channel": "GD Colon",
-   "published": "2026-10-01T02:29:37+00:00",
-   "views": 368714,
-   "short": true,
    "category": "latest"
   },
   {
@@ -115,7 +51,7 @@
    "title": "(NEW HARDEST) Spectre Day 11",
    "channel": "npesta",
    "published": "2026-09-28T21:26:37+00:00",
-   "views": 23506,
+   "views": 23521,
    "short": false,
    "category": "latest"
   },
@@ -124,7 +60,7 @@
    "title": "(NEW HARDEST) Spectre Day 10",
    "channel": "npesta",
    "published": "2026-09-26T21:22:42+00:00",
-   "views": 12270,
+   "views": 12272,
    "short": false,
    "category": "latest"
   },
@@ -133,7 +69,7 @@
    "title": "(NEW HARDEST) Spectre Day 9",
    "channel": "npesta",
    "published": "2026-09-26T02:06:41+00:00",
-   "views": 10306,
+   "views": 10307,
    "short": false,
    "category": "latest"
   },
@@ -142,7 +78,7 @@
    "title": "(NEW HARDEST) Spectre Day 8",
    "channel": "npesta",
    "published": "2026-09-24T21:23:57+00:00",
-   "views": 14077,
+   "views": 14078,
    "short": false,
    "category": "latest"
   },
@@ -151,7 +87,7 @@
    "title": "(NEW HARDEST) Spectre Day 7",
    "channel": "npesta",
    "published": "2026-09-21T20:13:46+00:00",
-   "views": 12340,
+   "views": 12341,
    "short": false,
    "category": "latest"
   },
@@ -183,20 +119,11 @@
    "category": "latest"
   },
   {
-   "id": "Ob0EySBG0Jw",
-   "title": "Let's discuss the 2.209 trailer and more!!",
-   "channel": "GD Colon",
-   "published": "2026-09-15T21:41:00+00:00",
-   "views": 66751,
-   "short": false,
-   "category": "latest"
-  },
-  {
    "id": "gLlwslqKvQc",
    "title": "Geometry Dash 2.209 Trailer",
    "channel": "RobTopGames",
    "published": "2026-09-15T19:30:06+00:00",
-   "views": 3708131,
+   "views": 3710356,
    "short": false,
    "category": "latest"
   },
@@ -205,7 +132,7 @@
    "title": "(NEW HARDEST) Spectre Day 3",
    "channel": "npesta",
    "published": "2026-09-14T19:45:19+00:00",
-   "views": 16245,
+   "views": 16246,
    "short": false,
    "category": "latest"
   },
@@ -214,7 +141,7 @@
    "title": "(NEW HARDEST) Spectre Day 2",
    "channel": "npesta",
    "published": "2026-09-13T19:28:21+00:00",
-   "views": 21525,
+   "views": 21526,
    "short": false,
    "category": "latest"
   },
@@ -228,20 +155,11 @@
    "category": "latest"
   },
   {
-   "id": "UIxWrE9M4Bc",
-   "title": "ICONIC Geometry Dash Videos",
-   "channel": "GD Colon",
-   "published": "2026-08-30T18:30:06+00:00",
-   "views": 483924,
-   "short": false,
-   "category": "latest"
-  },
-  {
    "id": "1z2b4xZdFvI",
    "title": "I Tried The Hardest Roblox Game",
    "channel": "npesta",
    "published": "2026-08-23T18:27:36+00:00",
-   "views": 130374,
+   "views": 130391,
    "short": false,
    "category": "latest"
   },
@@ -250,26 +168,8 @@
    "title": "Geometry Dash Duality Gauntlet Contest Results",
    "channel": "RobTopGames",
    "published": "2026-08-22T20:00:06+00:00",
-   "views": 635717,
+   "views": 635951,
    "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "1FKEFb2-0IQ",
-   "title": "top 10 GENERATIONAL geometry dash thumbnails",
-   "channel": "GD Colon",
-   "published": "2026-07-23T21:49:54+00:00",
-   "views": 556369,
-   "short": true,
-   "category": "latest"
-  },
-  {
-   "id": "9QtGRaUqmJI",
-   "title": "useful geometry dash websites",
-   "channel": "GD Colon",
-   "published": "2026-07-17T21:44:58+00:00",
-   "views": 442580,
-   "short": true,
    "category": "latest"
   },
   {
@@ -277,17 +177,8 @@
    "title": "Geometry Dash, but 1 STAR = 1 OBJECT",
    "channel": "Wulzy",
    "published": "2026-07-10T19:00:06+00:00",
-   "views": 374743,
+   "views": 374850,
    "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "Ga4ED2awXD0",
-   "title": "explaining MORE geometry dash terms",
-   "channel": "GD Colon",
-   "published": "2026-07-01T01:00:19+00:00",
-   "views": 1000338,
-   "short": true,
    "category": "latest"
   },
   {
@@ -295,52 +186,7 @@
    "title": "Deadlier Clubstep (Top 60!) by HeroZombie | Geometry Dash",
    "channel": "npesta",
    "published": "2026-06-30T16:00:37+00:00",
-   "views": 116634,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "R0E3Jlo6IRg",
-   "title": "explaining geometry dash terms",
-   "channel": "GD Colon",
-   "published": "2026-06-30T00:51:21+00:00",
-   "views": 1009505,
-   "short": true,
-   "category": "latest"
-  },
-  {
-   "id": "JmocYFlKlKI",
-   "title": "Geometry Dash explained for people who don't play it",
-   "channel": "GD Colon",
-   "published": "2026-06-19T16:30:06+00:00",
-   "views": 584785,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "1CFGGifzXUQ",
-   "title": "Let's hit 900,000 subscribers!!!",
-   "channel": "GD Colon",
-   "published": "2026-04-11T20:23:27+00:00",
-   "views": 22311,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "mpRNxz_q4Yg",
-   "title": "My Favorite Level Per Year | Geometry Dash",
-   "channel": "Viprin",
-   "published": "2026-04-07T14:37:16+00:00",
-   "views": 175858,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "y9X5dblh6Tg",
-   "title": "\"Lonely travel\" (Demon) by FunnyGame | Geometry Dash 2.0",
-   "channel": "Viprin",
-   "published": "2026-04-06T16:02:43+00:00",
-   "views": 44972,
+   "views": 116694,
    "short": false,
    "category": "latest"
   },
@@ -349,133 +195,7 @@
    "title": "Geometry Dash Duality Gauntlet Contest",
    "channel": "RobTopGames",
    "published": "2026-04-05T22:44:52+00:00",
-   "views": 892415,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "gAC--P4_A0I",
-   "title": "\"Sky Mirage\" (Demon) by Zoroa [All Coins] | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-04-05T14:53:26+00:00",
-   "views": 45422,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "mvP_svOEahw",
-   "title": "\"GrizzlyWare\" (Extreme Demon) by TwisterDude161 | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-04-02T18:51:52+00:00",
-   "views": 20862,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "Jvo0nAu-_7I",
-   "title": "How Geometry Dash Stole Everything [April Fools]",
-   "channel": "GD Colon",
-   "published": "2026-04-01T17:00:06+00:00",
-   "views": 699431,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "NEwOnB57igc",
-   "title": "\"Mission U\" (Insane Demon) by MattyS28 | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-30T19:23:31+00:00",
-   "views": 11171,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "4EHTy7syTFs",
-   "title": "\"Alkaline Shift\" (Demon) by Gonixel, tricipital, ivyteal & more | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-28T20:07:27+00:00",
-   "views": 12497,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "atMbJ9VGWe4",
-   "title": "\"CORE\" (Demon) by Kiriia | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-26T21:32:48+00:00",
-   "views": 12064,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "aCUkfAYR3mg",
-   "title": "\"The Crossing\" (Demon) by ItzKiba, Arclia, SnowEye & more | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-21T16:25:36+00:00",
-   "views": 49816,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "7com2_GQwks",
-   "title": "\"HYPERVOID\" (Demon) by Subwoofer | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-20T17:05:54+00:00",
-   "views": 59970,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "-TFpKteELkI",
-   "title": "\"thunderscape\" (Demon) by R3XX3R | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-19T18:41:17+00:00",
-   "views": 9518,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "F64yYY2utw0",
-   "title": "\"Gateway Prime\" (Demon) by vyp | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-15T22:28:45+00:00",
-   "views": 7799,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "0VQtjZnjNlI",
-   "title": "\"Cicada\" by Arunaa | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-14T00:04:39+00:00",
-   "views": 42103,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "NU4TpAFOKAs",
-   "title": "\"Effects Experimental\" by DangerousROBOT, MinAY, SnowEye & more | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-11T23:11:37+00:00",
-   "views": 11810,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "uvTzrAlNyjM",
-   "title": "\"Kalpa\" by Twandash & Peermen | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-08T18:16:01+00:00",
-   "views": 18941,
-   "short": false,
-   "category": "latest"
-  },
-  {
-   "id": "wiYX6a27Po8",
-   "title": "\"To Tango\" (Demon) by illybwoy, Viot & pocke | Geometry Dash 2.2",
-   "channel": "Viprin",
-   "published": "2026-03-04T23:13:18+00:00",
-   "views": 25559,
+   "views": 892583,
    "short": false,
    "category": "latest"
   },
@@ -484,7 +204,7 @@
    "title": "The Geometry Dash Awards 2025: Winners",
    "channel": "RobTopGames",
    "published": "2026-02-28T21:00:06+00:00",
-   "views": 897956,
+   "views": 898141,
    "short": false,
    "category": "latest"
   },
@@ -493,7 +213,7 @@
    "title": "Your STREAMER Of The Year? 🎙️ 2025 Awards 🏆 #geometrydash",
    "channel": "RobTopGames",
    "published": "2026-02-21T17:33:41+00:00",
-   "views": 754803,
+   "views": 755013,
    "short": true,
    "category": "latest"
   },
@@ -502,7 +222,7 @@
    "title": "These GD Levels Are EXTREME! 🥶 2025 Awards 🏆 #geometrydash",
    "channel": "RobTopGames",
    "published": "2026-02-18T21:29:51+00:00",
-   "views": 486086,
+   "views": 486215,
    "short": true,
    "category": "latest"
   },
@@ -511,7 +231,7 @@
    "title": "The Geometry Dash Awards 2025: Nominees",
    "channel": "RobTopGames",
    "published": "2026-02-14T21:00:06+00:00",
-   "views": 634979,
+   "views": 635024,
    "short": false,
    "category": "latest"
   },
@@ -520,7 +240,7 @@
    "title": "Geometry Dash Random Gauntlet Contest Results",
    "channel": "RobTopGames",
    "published": "2025-12-23T21:00:06+00:00",
-   "views": 572527,
+   "views": 572596,
    "short": false,
    "category": "latest"
   },
@@ -529,7 +249,7 @@
    "title": "Geometry Dash Artist Reveal 11: TOKYO MACHINE + CHOMPO",
    "channel": "RobTopGames",
    "published": "2025-11-14T20:41:48+00:00",
-   "views": 315487,
+   "views": 315504,
    "short": false,
    "category": "latest"
   },
@@ -538,7 +258,7 @@
    "title": "Geometry Dash Random Gauntlet Contest",
    "channel": "RobTopGames",
    "published": "2025-07-18T19:28:36+00:00",
-   "views": 827654,
+   "views": 827666,
    "short": false,
    "category": "latest"
   },
@@ -547,7 +267,7 @@
    "title": "One Last Woah",
    "channel": "Wulzy",
    "published": "2025-07-14T22:37:52+00:00",
-   "views": 296831,
+   "views": 296859,
    "short": false,
    "category": "latest"
   },
@@ -556,7 +276,7 @@
    "title": "one last woah verified 🔴 my final stream",
    "channel": "Wulzy",
    "published": "2025-07-14T18:46:42+00:00",
-   "views": 24906,
+   "views": 24908,
    "short": false,
    "category": "latest"
   },
@@ -565,7 +285,7 @@
    "title": "My FINAL Level is PLAYER COLORED!",
    "channel": "Wulzy",
    "published": "2025-07-13T19:00:01+00:00",
-   "views": 42138,
+   "views": 42142,
    "short": false,
    "category": "latest"
   },
@@ -574,7 +294,7 @@
    "title": "🔴 my final level request stream (mod)",
    "channel": "Wulzy",
    "published": "2025-07-13T16:53:45+00:00",
-   "views": 15500,
+   "views": 15501,
    "short": false,
    "category": "latest"
   },
@@ -583,7 +303,7 @@
    "title": "🔴 building my final level",
    "channel": "Wulzy",
    "published": "2025-07-12T16:06:03+00:00",
-   "views": 33443,
+   "views": 33445,
    "short": false,
    "category": "latest"
   },
@@ -592,7 +312,7 @@
    "title": "I Built a Level for 10 HOURS STRAIGHT...",
    "channel": "Wulzy",
    "published": "2025-07-09T19:30:03+00:00",
-   "views": 42440,
+   "views": 42450,
    "short": false,
    "category": "latest"
   },
@@ -601,7 +321,7 @@
    "title": "🔴 LEVEL REQUESTS 🔴 MOD 🔴 Geometry Dash",
    "channel": "Wulzy",
    "published": "2025-07-04T21:11:59+00:00",
-   "views": 6125,
+   "views": 6127,
    "short": false,
    "category": "latest"
   },
@@ -619,7 +339,7 @@
    "title": "Clubstep, but the HITBOXES are LATE?",
    "channel": "Wulzy",
    "published": "2025-07-02T21:15:01+00:00",
-   "views": 197192,
+   "views": 197203,
    "short": true,
    "category": "latest"
   },
@@ -637,7 +357,7 @@
    "title": "Stereo Madness, but the HITBOXES are LATE",
    "channel": "Wulzy",
    "published": "2025-07-01T21:15:03+00:00",
-   "views": 9380849,
+   "views": 9380870,
    "short": true,
    "category": "latest"
   },
@@ -655,7 +375,7 @@
    "title": "Stereo Madness, but all the hitboxes are 3 blocks late",
    "channel": "Wulzy",
    "published": "2025-06-30T19:00:27+00:00",
-   "views": 79470,
+   "views": 79474,
    "short": false,
    "category": "latest"
   },
@@ -664,7 +384,7 @@
    "title": "I made a level with CLUBSTEP'S CLICK PATTERN",
    "channel": "Wulzy",
    "published": "2025-06-29T19:30:03+00:00",
-   "views": 56716,
+   "views": 56718,
    "short": false,
    "category": "latest"
   },
@@ -673,7 +393,7 @@
    "title": "Geometry Dash Space Gauntlet Contest Results",
    "channel": "RobTopGames",
    "published": "2025-04-05T20:00:06+00:00",
-   "views": 895639,
+   "views": 895669,
    "short": false,
    "category": "latest"
   },
@@ -682,7 +402,7 @@
    "title": "The Geometry Dash Awards 2024: Winners",
    "channel": "RobTopGames",
    "published": "2025-03-01T21:00:06+00:00",
-   "views": 713627,
+   "views": 713650,
    "short": false,
    "category": "latest"
   },
@@ -691,7 +411,7 @@
    "title": "Who Is The BEST Platformer Creator? 🛠️ 2024 Awards 🏆 #geometrydash",
    "channel": "RobTopGames",
    "published": "2025-02-25T19:52:22+00:00",
-   "views": 636131,
+   "views": 636230,
    "short": true,
    "category": "latest"
   },
@@ -700,7 +420,7 @@
    "title": "Cool And HARD Platformer Levels 🔥 2024 Awards 🏆 #geometrydash",
    "channel": "RobTopGames",
    "published": "2025-02-24T00:52:12+00:00",
-   "views": 487596,
+   "views": 487659,
    "short": true,
    "category": "latest"
   },
@@ -709,7 +429,7 @@
    "title": "NCS x Geometry Dash Album Montage",
    "channel": "RobTopGames",
    "published": "2025-02-22T19:11:36+00:00",
-   "views": 269769,
+   "views": 269779,
    "short": false,
    "category": "latest"
   },
@@ -727,7 +447,7 @@
    "title": "V 25 Parametric Polymorphism",
    "channel": "Eric Van Wyk",
    "published": "2015-11-06T19:55:42+00:00",
-   "views": 601,
+   "views": 602,
    "short": false,
    "category": "latest"
   },
@@ -755,6 +475,105 @@
    "channel": "Eric Van Wyk",
    "published": "2015-11-06T18:39:20+00:00",
    "views": 2818,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "my0jbVfV7pQ",
+   "title": "V 21 Types Intro",
+   "channel": "Eric Van Wyk",
+   "published": "2015-11-06T17:05:41+00:00",
+   "views": 153,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "rUoUYAB2qVs",
+   "title": "V 20 Layout",
+   "channel": "Eric Van Wyk",
+   "published": "2015-11-06T16:48:15+00:00",
+   "views": 282,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "snLw0xyJgaQ",
+   "title": "V13 Designing Correct Programs",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-24T19:58:58+00:00",
+   "views": 3218,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "aSTKt3760rs",
+   "title": "V12 GCD part 6",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-23T21:45:25+00:00",
+   "views": 660,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "KPmxtK3GPxw",
+   "title": "V11 GCD part 5",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-23T18:34:47+00:00",
+   "views": 509,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "05W-pQ-nv90",
+   "title": "V10 GCD part 4",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-22T19:09:48+00:00",
+   "views": 650,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "2dhmwyQvj7c",
+   "title": "V9 GCD part 3",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-22T18:33:25+00:00",
+   "views": 788,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "TG-vHdDv63o",
+   "title": "V8 GCD part 2",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-22T17:19:59+00:00",
+   "views": 753,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "vn16XFmZGOs",
+   "title": "V7 GCD part 1",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-22T16:54:34+00:00",
+   "views": 1677,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "9pPt4GR3SEI",
+   "title": "V6 Demo part 2",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-22T01:10:56+00:00",
+   "views": 1700,
+   "short": false,
+   "category": "latest"
+  },
+  {
+   "id": "1pPXhSL3ZRU",
+   "title": "V5 Demos part 1",
+   "channel": "Eric Van Wyk",
+   "published": "2015-10-22T00:51:31+00:00",
+   "views": 2361,
    "short": false,
    "category": "latest"
   },
